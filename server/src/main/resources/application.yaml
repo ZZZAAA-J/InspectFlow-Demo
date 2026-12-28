@@ -1,0 +1,13 @@
+server:
+  address: 127.0.0.1
+  port: 50442
+spring:
+  application:
+    name: inspectflow-server
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://127.0.0.1:3306/inspectflow}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true

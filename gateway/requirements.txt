@@ -1,0 +1,5 @@
+numpy>=1.26
+opencv-python>=4.9
+PyQt5>=5.15
+pyserial==3.5
+requests>=2.31

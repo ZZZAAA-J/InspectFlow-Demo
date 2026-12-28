@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InspectFlow · 视觉检测管理平台</title>
+<script>try{if(localStorage.inspectTheme==='light') document.documentElement.dataset.theme='light'}catch{}</script>
+<link rel="stylesheet" href="flow.css">
+<script defer src="flow.js"></script>
+</head>
+<body>
+<header><div class="bar wrap">
+<a class="brand" href="#home"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true"><path fill="var(--teal)" d="M18 1 35 10 18 19 1 10Z"/><path stroke="var(--teal)" stroke-width="4" d="m2 17 16 8.5L34 17"/><path stroke="var(--teal)" opacity=".52" stroke-width="4" d="m2 25 16 8.5L34 25"/></svg>InspectFlow</a>
+<nav aria-label="主导航"></nav>
+<div class="tools"><span id="network" role="status">正在连接</span><button id="theme"></button></div>
+</div></header>
+<main class="wrap">
+<div class="heading"><h1></h1><div class="actions"><span id="sync"></span><button id="refresh">刷新数据</button></div></div>
+<div id="alert" role="alert" hidden></div>
+<div id="screen"></div>
+</main>
+<dialog><div class="section"><h2>检测详情</h2><button id="close" aria-label="关闭详情">×</button></div><dl id="detail"></dl></dialog>
+</body></html>
