@@ -2,6 +2,19 @@
 
 系统识别卡纸的缺口、污渍和折痕。USB 摄像头接在 Windows 电脑上，Python 负责定位卡纸、裁剪图像、识别颜色和检查托盘。ESP32-S3 接收图像，运行 C 语言视觉算法，综合多帧结果控制舵机。Spring Boot 提供检测记录、统计图表和设备心跳查询。
 
+## 实机演示
+
+[![蓝色卡纸进入检测区域，舵机带动托盘翻转并回位](docs/media/preview.gif)](docs/media/sorting.mp4)
+
+**[查看双向分拣视频 · 16 秒](docs/media/sorting.mp4)**　·　[下载 MP4](https://raw.githubusercontent.com/ZZZAAA-J/InspectFlow-Demo/main/docs/media/sorting.mp4)
+
+动图展示右向分流。视频从第 8 秒开始展示左向分流，右侧同步放大检测窗口。两段均为原速实拍，已静音。左右方向以设备指令为准。
+
+| 实验台全景 | 控制板与执行机构 |
+| :--- | :--- |
+| ![摄像头位于托盘上方，电脑显示预览界面](docs/media/setup.jpg) | ![ESP32-S3、LCD 与舵机接线](docs/media/controller.jpg) |
+| USB 摄像头俯拍托盘。拍照时处于 OFF 预览模式。 | LCD 显示 WAIT CARD，蓝色舵机连接分拣托盘。 |
+
 ## 数据流
 
 ```mermaid
